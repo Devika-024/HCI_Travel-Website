@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - Globe Trekker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">GLOBE TREKKER</div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="destinations.html" class="nav-link active">Destinations</a></li>
+                <li><a href="stories.html" class="nav-link">Stories</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Explore Destinations</h1>
+        <p>Discover amazing places around the world</p>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="filter-container">
+            <h3>Filter by Region</h3>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="asia">Asia</button>
+                <button class="filter-btn" data-filter="europe">Europe</button>
+                <button class="filter-btn" data-filter="americas">Americas</button>
+                <button class="filter-btn" data-filter="africa">Africa</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Grid -->
+    <section class="destinations-full">
+        <div class="destinations-container">
+            <div class="destination-item" data-region="asia">
+    <img 
+        src="images/dest-1.jpg" 
+        alt="Tokyo"
+        style="width: 500px; height: 300px; object-fit: cover;"
+    >
+    <h3>Tokyo, Japan</h3>
+    <p>Modern metropolis blending tradition and innovation</p>
+    <span class="region-tag">Asia</span>
+</div>
+<div class="destination-item" data-region="asia">
+    <img 
+        src="images/dest-2.jpg" 
+        alt="Bangkok"
+        style="width: 500px; height: 300px; object-fit: cover;"
+    >
+    <h3>Bangkok, Thailand</h3>
+    <p>Vibrant city with ornate temples and bustling markets</p>
+    <span class="region-tag">Asia</span>
+</div>
+<div class="destination-item" data-region="europe">
+    <img 
+        src="images/dest-3.jpg" 
+        alt="Paris"
+        style="width: 500px; height: 300px; object-fit: cover;"
+    >
+    <h3>Paris, France</h3>
+    <p>The City of Light with iconic landmarks and romance</p>
+    <span class="region-tag">Europe</span>
+</div>
+<div class="destination-item" data-region="europe">
+    <img 
+        src="images/dest-4.jpg" 
+        alt="Rome"
+        style="width: 500px; height: 300px; object-fit: cover;"
+    >
+    <h3>Rome, Italy</h3>
+    <p>Ancient history meets modern charm</p>
+    <span class="region-tag">Europe</span>
+</div>
+<div class="destination-item" data-region="americas">
+    <img 
+        src="images/dest-5.jpg" 
+        alt="New York"
+        style="width: 500px; height: 300px; object-fit: cover;"
+    >
+    <h3>New York, USA</h3>
+    <p>The city that never sleeps with endless attractions</p>
+    <span class="region-tag">Americas</span>
+</div>
+<div class="destination-item" data-region="americas">
+    <img 
+        src="images/dest-6.jpg" 
+        alt="Rio"
+        style="width: 500px; height: 300px; object-fit: cover;"
+    >
+    <h3>Rio de Janeiro, Brazil</h3>
+    <p>Stunning beaches and vibrant culture</p>
+    <span class="region-tag">Americas</span>
+</div>
+<div class="destination-item" data-region="africa">
+    <img 
+        src="images/dest-7.jpg" 
+        alt="Cairo"
+        style="width: 500px; height: 300px; object-fit: cover;"
+    >
+    <h3>Cairo, Egypt</h3>
+    <p>Gateway to ancient wonders and mysteries</p>
+    <span class="region-tag">Africa</span>
+</div>
+<div class="destination-item" data-region="africa">
+    <img 
+        src="images/dest-8.jpg" 
+        alt="Cape Town"
+        style="width: 500px; height: 300px; object-fit: cover;"
+    >
+    <h3>Cape Town, South Africa</h3>
+    <p>Scenic beauty with diverse culture and adventure</p>
+    <span class="region-tag">Africa</span>
+</div>
+<div class="destination-item" data-region="asia">
+    <img 
+        src="images/dest-9.jpg" 
+        alt="Bali"
+        style="width: 500px; height: 300px; object-fit: cover;"
+    >
+    <h3>Bali, Indonesia</h3>
+    <p>Tropical paradise with beaches and temples</p>
+    <span class="region-tag">Asia</span>
+</div>
+<div class="destination-item" data-region="europe">
+    <img 
+        src="images/dest-10.jpg" 
+        alt="Barcelona"
+        style="width: 500px; height: 300px; object-fit: cover;"
+    >
+    <h3>Barcelona, Spain</h3>
+    <p>Artistic city with unique architecture and beaches</p>
+    <span class="region-tag">Europe</span>
+</div>
+<div class="destination-item" data-region="americas">
+    <img 
+        src="images/dest-11.jpg" 
+        alt="Cancun"
+        style="width: 500px; height: 300px; object-fit: cover;"
+    >
+    <h3>Cancun, Mexico</h3>
+    <p>Caribbean paradise with pristine beaches</p>
+    <span class="region-tag">Americas</span>
+</div>
+<div class="destination-item" data-region="africa">
+    <img 
+        src="images/dest-12.jpg" 
+        alt="Marrakech"
+        style="width: 500px; height: 300px; object-fit: cover;"
+    >
+    <h3>Marrakech, Morocco</h3>
+    <p>Exotic city with vibrant souks and palaces</p>
+    <span class="region-tag">Africa</span>
+</div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>GLOBE TREKKER</h4>
+                <p>Your gateway to the world's most amazing destinations.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">Twitter</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="stories.html">Stories</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Travel Guide</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Support</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Globe Trekker. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

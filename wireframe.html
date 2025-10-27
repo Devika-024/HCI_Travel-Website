@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Website - Wireframes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 50px;
+            font-size: 2.5em;
+        }
+
+        .wireframes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .wireframe-page {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .wireframe-title {
+            background: #d4a574;
+            color: white;
+            padding: 20px;
+            font-size: 1.5em;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .wireframe-content {
+            padding: 20px;
+        }
+
+        .section {
+            margin-bottom: 15px;
+            border: 2px dashed #ccc;
+            padding: 15px;
+            border-radius: 4px;
+            background: #fafafa;
+        }
+
+        .section-label {
+            font-weight: bold;
+            color: #d4a574;
+            font-size: 0.9em;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+
+        .section-content {
+            color: #666;
+            font-size: 0.85em;
+            line-height: 1.4;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #e8d4c4 0%, #d4a574 100%);
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            border-radius: 4px;
+            margin-bottom: 15px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .grid-4 {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .card {
+            background: #e8d4c4;
+            height: 80px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            font-size: 0.8em;
+            text-align: center;
+            padding: 8px;
+        }
+
+        .card-wide {
+            background: #e8d4c4;
+            height: 60px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            font-size: 0.8em;
+            text-align: center;
+            padding: 8px;
+        }
+
+        .footer {
+            background: #333;
+            color: white;
+            padding: 15px;
+            border-radius: 4px;
+            font-size: 0.8em;
+            text-align: center;
+        }
+
+        .legend {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin-top: 40px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .legend h2 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            gap: 15px;
+        }
+
+        .legend-box {
+            width: 60px;
+            height: 40px;
+            border: 2px dashed #ccc;
+            background: #fafafa;
+            border-radius: 4px;
+        }
+
+        .legend-text {
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Travel Website - Wireframe Structure</h1>
+
+        <div class="wireframes-grid">
+            <!-- Page 1: Home -->
+            <div class="wireframe-page">
+                <div class="wireframe-title">1. Home (Landing Page)</div>
+                <div class="wireframe-content">
+                    <div class="section">
+                        <div class="section-label">Navigation</div>
+                        <div class="section-content">Logo | Menu Items | CTA Button</div>
+                    </div>
+
+                    <div class="hero">Hero Section</div>
+
+                    <div class="section">
+                        <div class="section-label">Top Destinations</div>
+                        <div class="grid-4">
+                            <div class="card">Dest 1</div>
+                            <div class="card">Dest 2</div>
+                            <div class="card">Dest 3</div>
+                            <div class="card">Dest 4</div>
+                        </div>
+                    </div>
+
+                    <div class="section">
+                        <div class="section-label">Latest Stories</div>
+                        <div class="grid-2">
+                            <div class="card-wide">Story 1</div>
+                            <div class="card-wide">Story 2</div>
+                        </div>
+                    </div>
+
+                    <div class="section">
+                        <div class="section-label">Trekker's Highlights</div>
+                        <div class="card-wide">Testimonials</div>
+                    </div>
+
+                    <div class="section">
+                        <div class="section-label">Newsletter</div>
+                        <div class="section-content">Email Input | Subscribe Button</div>
+                    </div>
+
+                    <div class="footer">Footer Links | Social Media</div>
+                </div>
+            </div>
+
+            <!-- Page 2: Destinations -->
+            <div class="wireframe-page">
+                <div class="wireframe-title">2. Destinations</div>
+                <div class="wireframe-content">
+                    <div class="section">
+                        <div class="section-label">Navigation</div>
+                        <div class="section-content">Logo | Menu Items | CTA Button</div>
+                    </div>
+
+                    <div class="section">
+                        <div class="section-label">Page Header</div>
+                        <div class="section-content">Title | Description</div>
+                    </div>
+
+                    <div class="section">
+                        <div class="section-label">Filters</div>
+                        <div class="section-content">Region Filter | Sort Options</div>
+                    </div>
+
+                    <div class="section">
+                        <div class="section-label">Destination Grid</div>
+                        <div class="grid-3">
+                            <div class="card">Dest</div>
+                            <div class="card">Dest</div>
+                            <div class="card">Dest</div>
+                        </div>
+                        <div class="grid-3">
+                            <div class="card">Dest</div>
+                            <div class="card">Dest</div>
+                            <div class="card">Dest</div>
+                        </div>
+                    </div>
+
+                    <div class="footer">Footer Links | Social Media</div>
+                </div>
+            </div>
+
+            <!-- Page 3: Stories -->
+            <div class="wireframe-page">
+                <div class="wireframe-title">3. Stories (Blog)</div>
+                <div class="wireframe-content">
+                    <div class="section">
+                        <div class="section-label">Navigation</div>
+                        <div class="section-content">Logo | Menu Items | CTA Button</div>
+                    </div>
+
+                    <div class="section">
+                        <div class="section-label">Page Header</div>
+                        <div class="section-content">Title | Description</div>
+                    </div>
+
+                    <div class="section">
+                        <div class="section-label">Featured Story</div>
+                        <div class="card-wide">Large Featured Article</div>
+                    </div>
+
+                    <div class="section">
+                        <div class="section-label">Story Grid</div>
+                        <div class="grid-2">
+                            <div class="card-wide">Story Card</div>
+                            <div class="card-wide">Story Card</div>
+                        </div>
+                        <div class="grid-2">
+                            <div class="card-wide">Story Card</div>
+                            <div class="card-wide">Story Card</div>
+                        </div>
+                    </div>
+
+                    <div class="footer">Footer Links | Social Media</div>
+                </div>
+            </div>
+
+            <!-- Page 4: Gallery -->
+            <div class="wireframe-page">
+                <div class="wireframe-title">4. Gallery</div>
+                <div class="wireframe-content">
+                    <div class="section">
+                        <div class="section-label">Navigation</div>
+                        <div class="section-content">Logo | Menu Items | CTA Button</div>
+                    </div>
+
+                    <div class="section">
+                        <div class="section-label">Page Header</div>
+                        <div class="section-content">Title | Description</div>
+                    </div>
+
+                    <div class="section">
+                        <div class="section-label">Photo Grid</div>
+                        <div class="grid-3">
+                            <div class="card">Photo</div>
+                            <div class="card">Photo</div>
+                            <div class="card">Photo</div>
+                        </div>
+                        <div class="grid-3">
+                            <div class="card">Photo</div>
+                            <div class="card">Photo</div>
+                            <div class="card">Photo</div>
+                        </div>
+                        <div class="grid-3">
+                            <div class="card">Photo</div>
+                            <div class="card">Photo</div>
+                            <div class="card">Photo</div>
+                        </div>
+                    </div>
+
+                    <div class="footer">Footer Links | Social Media</div>
+                </div>
+            </div>
+
+            <!-- Page 5: About -->
+            <div class="wireframe-page">
+                <div class="wireframe-title">5. About</div>
+                <div class="wireframe-content">
+                    <div class="section">
+                        <div class="section-label">Navigation</div>
+                        <div class="section-content">Logo | Menu Items | CTA Button</div>
+                    </div>
+
+                    <div class="hero">Hero Section</div>
+
+                    <div class="section">
+                        <div class="section-label">About Content</div>
+                        <div class="section-content">Company Story | Mission | Values</div>
+                    </div>
+
+                    <div class="section">
+                        <div class="section-label">Team Section</div>
+                        <div class="grid-3">
+                            <div class="card">Team Member</div>
+                            <div class="card">Team Member</div>
+                            <div class="card">Team Member</div>
+                        </div>
+                    </div>
+
+                    <div class="section">
+                        <div class="section-label">Statistics</div>
+                        <div class="grid-4">
+                            <div class="card">Stat</div>
+                            <div class="card">Stat</div>
+                            <div class="card">Stat</div>
+                            <div class="card">Stat</div>
+                        </div>
+                    </div>
+
+                    <div class="footer">Footer Links | Social Media</div>
+                </div>
+            </div>
+
+            <!-- Page 6: Contact -->
+            <div class="wireframe-page">
+                <div class="wireframe-title">6. Contact</div>
+                <div class="wireframe-content">
+                    <div class="section">
+                        <div class="section-label">Navigation</div>
+                        <div class="section-content">Logo | Menu Items | CTA Button</div>
+                    </div>
+
+                    <div class="section">
+                        <div class="section-label">Page Header</div>
+                        <div class="section-content">Title | Description</div>
+                    </div>
+
+                    <div class="section">
+                        <div class="section-label">Contact Form</div>
+                        <div class="section-content">Name | Email | Message | Submit</div>
+                    </div>
+
+                    <div class="section">
+                        <div class="section-label">Contact Info</div>
+                        <div class="grid-2">
+                            <div class="card-wide">Address</div>
+                            <div class="card-wide">Phone</div>
+                        </div>
+                    </div>
+
+                    <div class="section">
+                        <div class="section-label">FAQ Section</div>
+                        <div class="section-content">Frequently Asked Questions</div>
+                    </div>
+
+                    <div class="footer">Footer Links | Social Media</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Legend -->
+        <div class="legend">
+            <h2>Wireframe Legend</h2>
+            <div class="legend-item">
+                <div class="legend-box"></div>
+                <div class="legend-text"><strong>Dashed Box:</strong> Represents a content section or component</div>
+            </div>
+            <div class="legend-item">
+                <div style="width: 60px; height: 40px; background: linear-gradient(135deg, #e8d4c4 0%, #d4a574 100%); border-radius: 4px;"></div>
+                <div class="legend-text"><strong>Colored Box:</strong> Represents an image, card, or visual element</div>
+            </div>
+            <div class="legend-item">
+                <div style="width: 60px; height: 40px; background: #333; border-radius: 4px;"></div>
+                <div class="legend-text"><strong>Dark Box:</strong> Represents the footer section</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
